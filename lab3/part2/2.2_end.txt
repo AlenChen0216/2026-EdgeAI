@@ -1,0 +1,32 @@
+context tokens (including chat template): 1483 
+
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+            press  compression_ratio kept  answer  correct
+       full cache                0.0 100% 5831-TV     True
+       KnormPress                0.1  90% 5831-TV     True
+      SnapKVPress                0.1  90% 5831-TV     True
+StreamingLLMPress                0.1  90% 5831-TV     True
+       KnormPress                0.2  80% 5831-TV     True
+      SnapKVPress                0.2  80% 5831-TV     True
+StreamingLLMPress                0.2  80% 5831-TV     True
+       KnormPress                0.3  70% 5831-TV     True
+      SnapKVPress                0.3  70% 5831-TV     True
+StreamingLLMPress                0.3  70% 5831-TV     True
+       KnormPress                0.4  60% 5831-TV     True
+      SnapKVPress                0.4  60% 5831-TV     True
+StreamingLLMPress                0.4  60% 5831-TV     True
+       KnormPress                0.5  50% 5831-TV     True
+      SnapKVPress                0.5  50% 5831-TV     True
+StreamingLLMPress                0.5  50% 5831-TV     True
+       KnormPress                0.6  40% 5831-TV     True
+      SnapKVPress                0.6  40% 5831-TV     True
+StreamingLLMPress                0.6  40% 5831-TV     True
+       KnormPress                0.7  30% 5831-TV     True
+      SnapKVPress                0.7  30% 5831-TV     True
+StreamingLLMPress                0.7  30% 5831-TV     True
+       KnormPress                0.8  20% 5831-TV     True
+      SnapKVPress                0.8  20% 5831-TV     True
+StreamingLLMPress                0.8  20% 5831-TV     True
+       KnormPress                0.9  10%  583-TV    False
+      SnapKVPress                0.9  10% 5831-TV     True
+StreamingLLMPress                0.9  10% 5831-TV     True

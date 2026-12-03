@@ -1,0 +1,28 @@
+[project]
+name = "lab4-speculative-decoding"
+version = "0.1.0"
+description = "Lab 4: Speculative Decoding"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    # 2.14.x is the newest PyTorch with a CUDA 12.6 build. The CUDA 12.6 build runs on
+    # NVIDIA driver >= 525 (e.g. 535 on our T4 servers, and Colab); torch 2.15 only ships CUDA 13.x builds,
+    # which need driver >= 580.
+    "torch==2.14.1",
+    "transformers>=5.22,<6",
+    "accelerate",
+    "matplotlib",
+    "jupyterlab",
+    "ipykernel",
+    "datasets>=5.2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

@@ -1,0 +1,7 @@
+RULER 4K, 64 examples (string match, %)
+               no_press (0.00)  knorm (0.50)  my_keydiff (0.50)  my_snapkv (0.50)  my_snapkv (0.50, aware)  my_keydiff (0.50, aware)
+fwe                      93.75         87.50              85.42             87.50                     87.5                     81.25
+niah_single_2           100.00         68.75             100.00             50.00                    100.0                    100.00
+qa_1                     87.50         50.00              75.00             87.50                     87.5                     81.25
+vt                       87.50         85.00              85.00             21.25                     65.0                     83.75
+average                  92.19         72.81              86.36             61.56                     85.0                     86.56

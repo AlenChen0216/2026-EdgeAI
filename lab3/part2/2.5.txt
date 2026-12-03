@@ -1,0 +1,150 @@
+> python part2/run_ruler.py --press_name my_keydiff --compression_ratio 0.5 && python part2/run_ruler.py --press_name my_snapkv --compression_ratio 0.5 && python part2/show_results.py 
+/home/alen/2026-EdgeAI/lab3/.venv/lib/python3.11/site-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+KVgradPress replays the context with one forward and one backward pass per chunk, resulting in a computational overhead of 3-4 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVgrad algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+2026-12-02 18:18:26,902 - INFO - Set deterministic seeds to 42
+2026-12-02 18:18:26,902 - INFO - Initialized EvaluationRunner with config:
+{
+  "dataset": "ruler",
+  "data_dir": "4096-part2-subset-64",
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "device": null,
+  "press_name": "my_keydiff",
+  "compression_ratio": 0.5,
+  "key_channel_compression_ratio": null,
+  "head_compression_ratio": null,
+  "threshold": null,
+  "fraction": 1.0,
+  "max_new_tokens": null,
+  "max_context_length": null,
+  "query_aware": false,
+  "needle_depth": null,
+  "compression_interval": null,
+  "target_size": null,
+  "hidden_states_buffer_size": null,
+  "output_dir": "/home/alen/2026-EdgeAI/lab3/part2/results",
+  "log_level": "INFO",
+  "model_kwargs": {
+    "dtype": "float16",
+    "attn_implementation": "sdpa"
+  },
+  "trust_remote_code": false,
+  "press_init_command": null,
+  "seed": 42,
+  "fp8": false
+}
+2026-12-02 18:18:26,902 - INFO - Starting evaluation run...
+2026-12-02 18:18:26,902 - INFO - Output directory set to: /home/alen/2026-EdgeAI/lab3/part2/results
+2026-12-02 18:18:26,903 - INFO - Set MyKeyDiffPress compression_ratio to 0.5
+2026-12-02 18:18:26,903 - INFO - KV Press 'my_keydiff' setup.
+2026-12-02 18:18:26,903 - INFO - No device specified, auto-detected device: auto
+2026-12-02 18:18:26,903 - INFO - Using attn_implementation='sdpa' from model_kwargs.
+2026-12-02 18:18:26,903 - INFO - Loading model pipeline for: meta-llama/Llama-3.2-3B-Instruct on device: auto with model_kwargs: {'dtype': 'float16', 'attn_implementation': 'sdpa'}
+Loading weights: 100%|████████| 254/254 [00:00<00:00, 371.62it/s, Materializing param=model.norm.weight]
+2026-12-02 18:18:32,971 - INFO - Model pipeline loaded.
+2026-12-02 18:18:32,975 - INFO - Loaded the fixed Part 2 subset: 64 examples from /home/alen/2026-EdgeAI/lab3/part2/data/ruler_4k_subset.json
+2026-12-02 18:18:32,982 - INFO - Starting inference...
+Running Inference:  16%|██████████████████████▌                                                                                                                         | 10/64 [00:02<00:13,  3.91it/s]You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Running Inference: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 64/64 [00:16<00:00,  3.95it/s]
+2026-12-02 18:18:49,180 - INFO - Inference completed.
+2026-12-02 18:18:49,183 - INFO - Results saved to /home/alen/2026-EdgeAI/lab3/part2/results/ruler__4096-part2-subset-64__meta-llama--Llama-3.2-3B-Instruct__my_keydiff__0.50/predictions.csv
+2026-12-02 18:18:49,183 - INFO - Calculating metrics for dataset: ruler
+2026-12-02 18:18:49,184 - INFO - Metrics saved to /home/alen/2026-EdgeAI/lab3/part2/results/ruler__4096-part2-subset-64__meta-llama--Llama-3.2-3B-Instruct__my_keydiff__0.50/metrics.json
+2026-12-02 18:18:49,184 - INFO - Metrics:
+{
+  "fwe": {
+    "string_match": 85.42
+  },
+  "niah_single_2": {
+    "string_match": 100.0
+  },
+  "qa_1": {
+    "string_match": 75.0
+  },
+  "vt": {
+    "string_match": 85.0
+  }
+}
+2026-12-02 18:18:49,184 - INFO - Evaluation run completed successfully.
+/home/alen/2026-EdgeAI/lab3/.venv/lib/python3.11/site-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+KVgradPress replays the context with one forward and one backward pass per chunk, resulting in a computational overhead of 3-4 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVgrad algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+2026-12-02 18:18:52,090 - INFO - Set deterministic seeds to 42
+2026-12-02 18:18:52,090 - INFO - Initialized EvaluationRunner with config:
+{
+  "dataset": "ruler",
+  "data_dir": "4096-part2-subset-64",
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "device": null,
+  "press_name": "my_snapkv",
+  "compression_ratio": 0.5,
+  "key_channel_compression_ratio": null,
+  "head_compression_ratio": null,
+  "threshold": null,
+  "fraction": 1.0,
+  "max_new_tokens": null,
+  "max_context_length": null,
+  "query_aware": false,
+  "needle_depth": null,
+  "compression_interval": null,
+  "target_size": null,
+  "hidden_states_buffer_size": null,
+  "output_dir": "/home/alen/2026-EdgeAI/lab3/part2/results",
+  "log_level": "INFO",
+  "model_kwargs": {
+    "dtype": "float16",
+    "attn_implementation": "sdpa"
+  },
+  "trust_remote_code": false,
+  "press_init_command": null,
+  "seed": 42,
+  "fp8": false
+}
+2026-12-02 18:18:52,090 - INFO - Starting evaluation run...
+2026-12-02 18:18:52,090 - INFO - Output directory set to: /home/alen/2026-EdgeAI/lab3/part2/results
+2026-12-02 18:18:52,090 - INFO - Set MySnapKVPress compression_ratio to 0.5
+2026-12-02 18:18:52,090 - INFO - KV Press 'my_snapkv' setup.
+2026-12-02 18:18:52,090 - INFO - No device specified, auto-detected device: auto
+2026-12-02 18:18:52,090 - INFO - Using attn_implementation='sdpa' from model_kwargs.
+2026-12-02 18:18:52,090 - INFO - Loading model pipeline for: meta-llama/Llama-3.2-3B-Instruct on device: auto with model_kwargs: {'dtype': 'float16', 'attn_implementation': 'sdpa'}
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████| 254/254 [00:00<00:00, 372.61it/s, Materializing param=model.norm.weight]
+2026-12-02 18:18:58,091 - INFO - Model pipeline loaded.
+2026-12-02 18:18:58,096 - INFO - Loaded the fixed Part 2 subset: 64 examples from /home/alen/2026-EdgeAI/lab3/part2/data/ruler_4k_subset.json
+2026-12-02 18:18:58,098 - INFO - Starting inference...
+Running Inference:  16%|██████████████████████▌                                                                                                                         | 10/64 [00:03<00:15,  3.58it/s]You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Running Inference: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 64/64 [00:18<00:00,  3.45it/s]
+2026-12-02 18:19:16,669 - INFO - Inference completed.
+2026-12-02 18:19:16,670 - INFO - Results saved to /home/alen/2026-EdgeAI/lab3/part2/results/ruler__4096-part2-subset-64__meta-llama--Llama-3.2-3B-Instruct__my_snapkv__0.50/predictions.csv
+2026-12-02 18:19:16,670 - INFO - Calculating metrics for dataset: ruler
+2026-12-02 18:19:16,671 - INFO - Metrics saved to /home/alen/2026-EdgeAI/lab3/part2/results/ruler__4096-part2-subset-64__meta-llama--Llama-3.2-3B-Instruct__my_snapkv__0.50/metrics.json
+2026-12-02 18:19:16,671 - INFO - Metrics:
+{
+  "fwe": {
+    "string_match": 87.5
+  },
+  "niah_single_2": {
+    "string_match": 50.0
+  },
+  "qa_1": {
+    "string_match": 87.5
+  },
+  "vt": {
+    "string_match": 21.25
+  }
+}
+2026-12-02 18:19:16,671 - INFO - Evaluation run completed successfully.
+RULER 4K, 64 examples (string match, %)
+               no_press (0.00)  knorm (0.50)  my_keydiff (0.50)  my_snapkv (0.50)
+fwe                      93.75         87.50              85.42             87.50
+niah_single_2           100.00         68.75             100.00             50.00
+qa_1                     87.50         50.00              75.00             87.50
+vt                       87.50         85.00              85.00             21.25
+average                  92.19         72.81              86.36             61.56

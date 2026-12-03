@@ -1,0 +1,4223 @@
+{
+  "case": 1,
+  "rate": 0.75,
+  "wbits": null,
+  "group_size": 128,
+  "svd_rate": 0.21,
+  "svd_method": "whiten",
+  "svd_samples": 128,
+  "svd_seqlen": 2048,
+  "svd_damp": 0.0001,
+  "quantizer": "gptq",
+  "qparam_method": "minmax",
+  "mse_grid_size": 21,
+  "mse_min_ratio": 0.5,
+  "gptq_samples": 128,
+  "gptq_seqlen": 2048,
+  "gptq_damp": 0.01,
+  "gptq_block_size": 128,
+  "metrics_json": "case1_test.json",
+  "submission_output": false,
+  "model": "Qwen/Qwen3-4B",
+  "dtype": "float16",
+  "seed": 0,
+  "ppl": 14.699745283829614,
+  "compression_ratio": 0.7650151240361202,
+  "torch": "2.7.0+cu128",
+  "cuda": "12.8",
+  "storage": {
+    "layers": [
+      {
+        "name": "model.layers.0.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.0.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.0.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.0.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.0.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.0.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.0.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.1.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.2.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.3.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.4.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.5.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.6.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.7.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.8.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.9.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.10.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.11.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.12.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.13.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.14.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.15.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.16.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.17.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.18.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.19.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.20.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.21.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.22.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.23.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.24.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.25.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.26.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.27.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.28.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.29.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.30.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.31.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.32.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.33.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.34.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.self_attn.q_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.self_attn.k_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.self_attn.v_proj",
+        "original_bytes": 5242880,
+        "compressed_bytes": 1474592,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.self_attn.o_proj",
+        "original_bytes": 20971520,
+        "compressed_bytes": 5898272,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.mlp.gate_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.mlp.up_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      },
+      {
+        "name": "model.layers.35.mlp.down_proj",
+        "original_bytes": 49807360,
+        "compressed_bytes": 10895392,
+        "type": "PackedLinear"
+      }
+    ],
+    "extra_bytes": {},
+    "original_bytes": 7266631680,
+    "compressed_bytes": 1707548544,
+    "compression_ratio": 0.7650151240361202,
+    "svd": null,
+    "pruning": null
+  },
+  "gptq": {
+    "algorithm": "GPTQ",
+    "settings": {
+      "samples": 128,
+      "seqlen": 2048,
+      "damp": 0.01,
+      "block_size": 128,
+      "seed": 0
+    },
+    "act_order": false,
+    "groups": "dynamic_contiguous",
+    "sequential": true,
+    "calibration": {
+      "dataset": "wikitext",
+      "dataset_config": "wikitext-2-raw-v1",
+      "split": "train",
+      "dataset_fingerprint": "7c4dea6941cc4a0a",
+      "window_starts": [
+        1615835,
+        1764005,
+        169803,
+        1085975,
+        2144441,
+        2038128,
+        1698416,
+        1272185,
+        1998992,
+        1501767,
+        2446881,
+        916215,
+        2116810,
+        584156,
+        1182113,
+        586136,
+        397749,
+        1050699,
+        2233733,
+        616400,
+        1300853,
+        414243,
+        309298,
+        1384947,
+        1980310,
+        2348028,
+        422371,
+        1483908,
+        1821048,
+        1326225,
+        857641,
+        2317452,
+        2000724,
+        1856790,
+        2186715,
+        1092583,
+        261219,
+        2301411,
+        58895,
+        391210,
+        1672787,
+        4793,
+        2070215,
+        1397270,
+        1023036,
+        1364005,
+        264175,
+        801393,
+        2380312,
+        929893,
+        1000827,
+        597664,
+        2277464,
+        1878920,
+        382587,
+        337414,
+        1342406,
+        2130457,
+        2052217,
+        457421,
+        1264359,
+        2312182,
+        1220922,
+        523494,
+        2296133,
+        1395656,
+        2266113,
+        852290,
+        2295249,
+        2464644,
+        1206522,
+        1866419,
+        384332,
+        2501008,
+        1614392,
+        1329790,
+        2414455,
+        1015471,
+        1217730,
+        771201,
+        794364,
+        783200,
+        138296,
+        1090754,
+        1998715,
+        289764,
+        376750,
+        546200,
+        627259,
+        162074,
+        336585,
+        2267440,
+        1641214,
+        2200222,
+        1156093,
+        2188546,
+        987765,
+        902619,
+        2473805,
+        1759188,
+        2431417,
+        1154317,
+        1889798,
+        2066346,
+        1498908,
+        345497,
+        1360316,
+        483811,
+        2040294,
+        2462369,
+        1406226,
+        798506,
+        1019365,
+        67985,
+        1136815,
+        491296,
+        924678,
+        1560533,
+        715052,
+        1394757,
+        1787323,
+        260854,
+        421978,
+        613871,
+        917602,
+        189725,
+        2406968,
+        2240588
+      ],
+      "token_ids_sha256": "ec0a043b2c48080ebb5cce82773928c13562007527fc443b1fd8f651a02820d8"
+    },
+    "layers": [
+      {
+        "name": "model.layers.0.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 1.5033942872832995e-05,
+        "damped_quadratic_loss": 0.012179133482277393
+      },
+      {
+        "name": "model.layers.0.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 1.5033942872832995e-05,
+        "damped_quadratic_loss": 0.003353242529556155
+      },
+      {
+        "name": "model.layers.0.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 1.5033942872832995e-05,
+        "damped_quadratic_loss": 0.002928480738773942
+      },
+      {
+        "name": "model.layers.0.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 9.205591595673468e-06,
+        "damped_quadratic_loss": 0.007272330112755299
+      },
+      {
+        "name": "model.layers.0.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0002630569797474891,
+        "damped_quadratic_loss": 3.5203776359558105
+      },
+      {
+        "name": "model.layers.0.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0002630569797474891,
+        "damped_quadratic_loss": 3.0961649417877197
+      },
+      {
+        "name": "model.layers.0.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 2.7230966225033626e-05,
+        "damped_quadratic_loss": 0.4448879659175873
+      },
+      {
+        "name": "model.layers.1.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 2.8626893254113384e-05,
+        "damped_quadratic_loss": 0.016143539920449257
+      },
+      {
+        "name": "model.layers.1.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 2.8626893254113384e-05,
+        "damped_quadratic_loss": 0.004374487791210413
+      },
+      {
+        "name": "model.layers.1.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 2.8626893254113384e-05,
+        "damped_quadratic_loss": 0.004621568601578474
+      },
+      {
+        "name": "model.layers.1.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 1.1959834409935866e-05,
+        "damped_quadratic_loss": 0.009726669639348984
+      },
+      {
+        "name": "model.layers.1.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03222542628645897,
+        "damped_quadratic_loss": 60.0498046875
+      },
+      {
+        "name": "model.layers.1.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03222542628645897,
+        "damped_quadratic_loss": 27.464460372924805
+      },
+      {
+        "name": "model.layers.1.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 3.875992479152046e-05,
+        "damped_quadratic_loss": 0.5211909413337708
+      },
+      {
+        "name": "model.layers.2.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 5.453724224935286e-05,
+        "damped_quadratic_loss": 0.05342507362365723
+      },
+      {
+        "name": "model.layers.2.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 5.453724224935286e-05,
+        "damped_quadratic_loss": 0.014873810112476349
+      },
+      {
+        "name": "model.layers.2.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 5.453724224935286e-05,
+        "damped_quadratic_loss": 0.015436429530382156
+      },
+      {
+        "name": "model.layers.2.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 1.4484496205113828e-05,
+        "damped_quadratic_loss": 0.013115305453538895
+      },
+      {
+        "name": "model.layers.2.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0740116611123085,
+        "damped_quadratic_loss": 94.45877075195312
+      },
+      {
+        "name": "model.layers.2.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0740116611123085,
+        "damped_quadratic_loss": 75.38309478759766
+      },
+      {
+        "name": "model.layers.2.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 2.0204472093610093e-05,
+        "damped_quadratic_loss": 0.37741196155548096
+      },
+      {
+        "name": "model.layers.3.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00011427659046603367,
+        "damped_quadratic_loss": 0.09783408045768738
+      },
+      {
+        "name": "model.layers.3.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00011427659046603367,
+        "damped_quadratic_loss": 0.02489165961742401
+      },
+      {
+        "name": "model.layers.3.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00011427659046603367,
+        "damped_quadratic_loss": 0.027067501097917557
+      },
+      {
+        "name": "model.layers.3.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 2.4675116947037168e-05,
+        "damped_quadratic_loss": 0.023204607889056206
+      },
+      {
+        "name": "model.layers.3.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03994984179735184,
+        "damped_quadratic_loss": 118.85310363769531
+      },
+      {
+        "name": "model.layers.3.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03994984179735184,
+        "damped_quadratic_loss": 63.07429122924805
+      },
+      {
+        "name": "model.layers.3.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 6.135688454378396e-05,
+        "damped_quadratic_loss": 1.3498128652572632
+      },
+      {
+        "name": "model.layers.4.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00018321936659049243,
+        "damped_quadratic_loss": 0.21727478504180908
+      },
+      {
+        "name": "model.layers.4.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00018321936659049243,
+        "damped_quadratic_loss": 0.05703078210353851
+      },
+      {
+        "name": "model.layers.4.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00018321936659049243,
+        "damped_quadratic_loss": 0.06182493269443512
+      },
+      {
+        "name": "model.layers.4.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 3.766501322388649e-05,
+        "damped_quadratic_loss": 0.040722038596868515
+      },
+      {
+        "name": "model.layers.4.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.018305528908967972,
+        "damped_quadratic_loss": 142.32850646972656
+      },
+      {
+        "name": "model.layers.4.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.018305528908967972,
+        "damped_quadratic_loss": 59.146549224853516
+      },
+      {
+        "name": "model.layers.4.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0001353278203168884,
+        "damped_quadratic_loss": 2.4140493869781494
+      },
+      {
+        "name": "model.layers.5.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00023690445232205093,
+        "damped_quadratic_loss": 0.2397722601890564
+      },
+      {
+        "name": "model.layers.5.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00023690445232205093,
+        "damped_quadratic_loss": 0.060347769409418106
+      },
+      {
+        "name": "model.layers.5.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00023690445232205093,
+        "damped_quadratic_loss": 0.06772514432668686
+      },
+      {
+        "name": "model.layers.5.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 6.446080806199461e-05,
+        "damped_quadratic_loss": 0.0644325539469719
+      },
+      {
+        "name": "model.layers.5.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004737806972116232,
+        "damped_quadratic_loss": 62.3599853515625
+      },
+      {
+        "name": "model.layers.5.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004737806972116232,
+        "damped_quadratic_loss": 33.20673370361328
+      },
+      {
+        "name": "model.layers.5.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00019407035142648965,
+        "damped_quadratic_loss": 3.436384916305542
+      },
+      {
+        "name": "model.layers.6.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00048586379853077233,
+        "damped_quadratic_loss": 0.5310767889022827
+      },
+      {
+        "name": "model.layers.6.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00048586379853077233,
+        "damped_quadratic_loss": 0.12637266516685486
+      },
+      {
+        "name": "model.layers.6.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00048586379853077233,
+        "damped_quadratic_loss": 0.14649319648742676
+      },
+      {
+        "name": "model.layers.6.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0001479615893913433,
+        "damped_quadratic_loss": 0.1930951327085495
+      },
+      {
+        "name": "model.layers.6.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0053010741248726845,
+        "damped_quadratic_loss": 67.03414916992188
+      },
+      {
+        "name": "model.layers.6.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0053010741248726845,
+        "damped_quadratic_loss": 41.45292282104492
+      },
+      {
+        "name": "model.layers.6.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.02728458121418953,
+        "damped_quadratic_loss": 33.598167419433594
+      },
+      {
+        "name": "model.layers.7.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0011749004479497671,
+        "damped_quadratic_loss": 1.0536863803863525
+      },
+      {
+        "name": "model.layers.7.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0011749004479497671,
+        "damped_quadratic_loss": 0.2806210517883301
+      },
+      {
+        "name": "model.layers.7.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0011749004479497671,
+        "damped_quadratic_loss": 0.3107515871524811
+      },
+      {
+        "name": "model.layers.7.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00016141112428158522,
+        "damped_quadratic_loss": 0.2226969450712204
+      },
+      {
+        "name": "model.layers.7.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.006325890775769949,
+        "damped_quadratic_loss": 83.45430755615234
+      },
+      {
+        "name": "model.layers.7.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.006325890775769949,
+        "damped_quadratic_loss": 55.565940856933594
+      },
+      {
+        "name": "model.layers.7.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0002941530547104776,
+        "damped_quadratic_loss": 6.146427631378174
+      },
+      {
+        "name": "model.layers.8.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0015557392034679651,
+        "damped_quadratic_loss": 1.80265474319458
+      },
+      {
+        "name": "model.layers.8.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0015557392034679651,
+        "damped_quadratic_loss": 0.46412691473960876
+      },
+      {
+        "name": "model.layers.8.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0015557392034679651,
+        "damped_quadratic_loss": 0.5513831973075867
+      },
+      {
+        "name": "model.layers.8.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00025760300923138857,
+        "damped_quadratic_loss": 0.33845216035842896
+      },
+      {
+        "name": "model.layers.8.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0031906897202134132,
+        "damped_quadratic_loss": 72.60752868652344
+      },
+      {
+        "name": "model.layers.8.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0031906897202134132,
+        "damped_quadratic_loss": 60.15989685058594
+      },
+      {
+        "name": "model.layers.8.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0003684812400024384,
+        "damped_quadratic_loss": 8.592004776000977
+      },
+      {
+        "name": "model.layers.9.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001803744351491332,
+        "damped_quadratic_loss": 2.123699903488159
+      },
+      {
+        "name": "model.layers.9.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001803744351491332,
+        "damped_quadratic_loss": 0.576507031917572
+      },
+      {
+        "name": "model.layers.9.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001803744351491332,
+        "damped_quadratic_loss": 0.6421360373497009
+      },
+      {
+        "name": "model.layers.9.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00030230070115067065,
+        "damped_quadratic_loss": 0.36735379695892334
+      },
+      {
+        "name": "model.layers.9.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0046703144907951355,
+        "damped_quadratic_loss": 114.65994262695312
+      },
+      {
+        "name": "model.layers.9.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0046703144907951355,
+        "damped_quadratic_loss": 75.20649719238281
+      },
+      {
+        "name": "model.layers.9.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00044125670683570206,
+        "damped_quadratic_loss": 8.200491905212402
+      },
+      {
+        "name": "model.layers.10.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003026064019650221,
+        "damped_quadratic_loss": 3.2740440368652344
+      },
+      {
+        "name": "model.layers.10.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003026064019650221,
+        "damped_quadratic_loss": 0.8369799256324768
+      },
+      {
+        "name": "model.layers.10.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003026064019650221,
+        "damped_quadratic_loss": 1.0345759391784668
+      },
+      {
+        "name": "model.layers.10.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0004171507607679814,
+        "damped_quadratic_loss": 0.503851056098938
+      },
+      {
+        "name": "model.layers.10.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003837377531453967,
+        "damped_quadratic_loss": 89.6207046508789
+      },
+      {
+        "name": "model.layers.10.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003837377531453967,
+        "damped_quadratic_loss": 63.65216064453125
+      },
+      {
+        "name": "model.layers.10.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00039731612196192145,
+        "damped_quadratic_loss": 7.325448036193848
+      },
+      {
+        "name": "model.layers.11.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0014539677649736404,
+        "damped_quadratic_loss": 1.535346269607544
+      },
+      {
+        "name": "model.layers.11.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0014539677649736404,
+        "damped_quadratic_loss": 0.41154804825782776
+      },
+      {
+        "name": "model.layers.11.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0014539677649736404,
+        "damped_quadratic_loss": 0.4625115990638733
+      },
+      {
+        "name": "model.layers.11.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0003504987107589841,
+        "damped_quadratic_loss": 0.3918374478816986
+      },
+      {
+        "name": "model.layers.11.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0033814338967204094,
+        "damped_quadratic_loss": 73.40199279785156
+      },
+      {
+        "name": "model.layers.11.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0033814338967204094,
+        "damped_quadratic_loss": 58.7294921875
+      },
+      {
+        "name": "model.layers.11.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00035331337130628526,
+        "damped_quadratic_loss": 6.934312343597412
+      },
+      {
+        "name": "model.layers.12.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0018452689982950687,
+        "damped_quadratic_loss": 1.7728204727172852
+      },
+      {
+        "name": "model.layers.12.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0018452689982950687,
+        "damped_quadratic_loss": 0.46128618717193604
+      },
+      {
+        "name": "model.layers.12.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0018452689982950687,
+        "damped_quadratic_loss": 0.527777373790741
+      },
+      {
+        "name": "model.layers.12.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00048279593465849757,
+        "damped_quadratic_loss": 0.41827449202537537
+      },
+      {
+        "name": "model.layers.12.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003229438792914152,
+        "damped_quadratic_loss": 63.38525390625
+      },
+      {
+        "name": "model.layers.12.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003229438792914152,
+        "damped_quadratic_loss": 55.803062438964844
+      },
+      {
+        "name": "model.layers.12.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00034588604466989636,
+        "damped_quadratic_loss": 6.736823081970215
+      },
+      {
+        "name": "model.layers.13.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001303752651438117,
+        "damped_quadratic_loss": 1.3066020011901855
+      },
+      {
+        "name": "model.layers.13.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001303752651438117,
+        "damped_quadratic_loss": 0.3380679488182068
+      },
+      {
+        "name": "model.layers.13.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001303752651438117,
+        "damped_quadratic_loss": 0.36095842719078064
+      },
+      {
+        "name": "model.layers.13.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00041182467248290777,
+        "damped_quadratic_loss": 0.3112542927265167
+      },
+      {
+        "name": "model.layers.13.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0033015641383826733,
+        "damped_quadratic_loss": 58.778377532958984
+      },
+      {
+        "name": "model.layers.13.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0033015641383826733,
+        "damped_quadratic_loss": 56.83544921875
+      },
+      {
+        "name": "model.layers.13.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00036185726639814675,
+        "damped_quadratic_loss": 7.436915874481201
+      },
+      {
+        "name": "model.layers.14.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0027237888425588608,
+        "damped_quadratic_loss": 2.2822632789611816
+      },
+      {
+        "name": "model.layers.14.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0027237888425588608,
+        "damped_quadratic_loss": 0.5773051977157593
+      },
+      {
+        "name": "model.layers.14.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0027237888425588608,
+        "damped_quadratic_loss": 0.6519979238510132
+      },
+      {
+        "name": "model.layers.14.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0008251300314441323,
+        "damped_quadratic_loss": 0.6866260170936584
+      },
+      {
+        "name": "model.layers.14.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00339343398809433,
+        "damped_quadratic_loss": 56.995601654052734
+      },
+      {
+        "name": "model.layers.14.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00339343398809433,
+        "damped_quadratic_loss": 55.59855651855469
+      },
+      {
+        "name": "model.layers.14.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0003239552315790206,
+        "damped_quadratic_loss": 6.3529953956604
+      },
+      {
+        "name": "model.layers.15.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0026069835294038057,
+        "damped_quadratic_loss": 2.174405336380005
+      },
+      {
+        "name": "model.layers.15.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0026069835294038057,
+        "damped_quadratic_loss": 0.5537276268005371
+      },
+      {
+        "name": "model.layers.15.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0026069835294038057,
+        "damped_quadratic_loss": 0.5819607377052307
+      },
+      {
+        "name": "model.layers.15.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0008770379354245961,
+        "damped_quadratic_loss": 0.5254378318786621
+      },
+      {
+        "name": "model.layers.15.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003273717360571027,
+        "damped_quadratic_loss": 52.03982925415039
+      },
+      {
+        "name": "model.layers.15.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003273717360571027,
+        "damped_quadratic_loss": 52.76984405517578
+      },
+      {
+        "name": "model.layers.15.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0003102401678916067,
+        "damped_quadratic_loss": 6.0862932205200195
+      },
+      {
+        "name": "model.layers.16.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004173843655735254,
+        "damped_quadratic_loss": 4.0571818351745605
+      },
+      {
+        "name": "model.layers.16.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004173843655735254,
+        "damped_quadratic_loss": 0.982079267501831
+      },
+      {
+        "name": "model.layers.16.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004173843655735254,
+        "damped_quadratic_loss": 1.2015674114227295
+      },
+      {
+        "name": "model.layers.16.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0007185503491200507,
+        "damped_quadratic_loss": 0.6048290133476257
+      },
+      {
+        "name": "model.layers.16.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0035008438862860203,
+        "damped_quadratic_loss": 57.35075759887695
+      },
+      {
+        "name": "model.layers.16.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0035008438862860203,
+        "damped_quadratic_loss": 54.949188232421875
+      },
+      {
+        "name": "model.layers.16.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.022869765758514404,
+        "damped_quadratic_loss": 17.949359893798828
+      },
+      {
+        "name": "model.layers.17.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0035278662107884884,
+        "damped_quadratic_loss": 3.367372512817383
+      },
+      {
+        "name": "model.layers.17.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0035278662107884884,
+        "damped_quadratic_loss": 0.7395322918891907
+      },
+      {
+        "name": "model.layers.17.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0035278662107884884,
+        "damped_quadratic_loss": 0.897803783416748
+      },
+      {
+        "name": "model.layers.17.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0010860085021704435,
+        "damped_quadratic_loss": 0.573763370513916
+      },
+      {
+        "name": "model.layers.17.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0033091565128415823,
+        "damped_quadratic_loss": 49.69141387939453
+      },
+      {
+        "name": "model.layers.17.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0033091565128415823,
+        "damped_quadratic_loss": 48.610870361328125
+      },
+      {
+        "name": "model.layers.17.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0003131504636257887,
+        "damped_quadratic_loss": 5.665273189544678
+      },
+      {
+        "name": "model.layers.18.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004482712130993605,
+        "damped_quadratic_loss": 3.4815151691436768
+      },
+      {
+        "name": "model.layers.18.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004482712130993605,
+        "damped_quadratic_loss": 0.8361061811447144
+      },
+      {
+        "name": "model.layers.18.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004482712130993605,
+        "damped_quadratic_loss": 1.0153007507324219
+      },
+      {
+        "name": "model.layers.18.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001194638549350202,
+        "damped_quadratic_loss": 0.606757640838623
+      },
+      {
+        "name": "model.layers.18.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003585794474929571,
+        "damped_quadratic_loss": 52.98482894897461
+      },
+      {
+        "name": "model.layers.18.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003585794474929571,
+        "damped_quadratic_loss": 52.738563537597656
+      },
+      {
+        "name": "model.layers.18.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0003989092947449535,
+        "damped_quadratic_loss": 6.925530910491943
+      },
+      {
+        "name": "model.layers.19.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00901324674487114,
+        "damped_quadratic_loss": 6.54110050201416
+      },
+      {
+        "name": "model.layers.19.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00901324674487114,
+        "damped_quadratic_loss": 1.5082790851593018
+      },
+      {
+        "name": "model.layers.19.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00901324674487114,
+        "damped_quadratic_loss": 1.693344235420227
+      },
+      {
+        "name": "model.layers.19.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0015261030057445168,
+        "damped_quadratic_loss": 0.8825802803039551
+      },
+      {
+        "name": "model.layers.19.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00410436512902379,
+        "damped_quadratic_loss": 54.733558654785156
+      },
+      {
+        "name": "model.layers.19.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00410436512902379,
+        "damped_quadratic_loss": 55.05112075805664
+      },
+      {
+        "name": "model.layers.19.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00047350695240311325,
+        "damped_quadratic_loss": 8.292769432067871
+      },
+      {
+        "name": "model.layers.20.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.008375215344130993,
+        "damped_quadratic_loss": 5.96038818359375
+      },
+      {
+        "name": "model.layers.20.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.008375215344130993,
+        "damped_quadratic_loss": 1.255285620689392
+      },
+      {
+        "name": "model.layers.20.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.008375215344130993,
+        "damped_quadratic_loss": 1.492854356765747
+      },
+      {
+        "name": "model.layers.20.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0014021851820871234,
+        "damped_quadratic_loss": 0.8215372562408447
+      },
+      {
+        "name": "model.layers.20.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004462781827896833,
+        "damped_quadratic_loss": 58.35983657836914
+      },
+      {
+        "name": "model.layers.20.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004462781827896833,
+        "damped_quadratic_loss": 60.08875274658203
+      },
+      {
+        "name": "model.layers.20.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0004980778321623802,
+        "damped_quadratic_loss": 9.08397388458252
+      },
+      {
+        "name": "model.layers.21.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.012068847194314003,
+        "damped_quadratic_loss": 7.363966464996338
+      },
+      {
+        "name": "model.layers.21.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.012068847194314003,
+        "damped_quadratic_loss": 1.667583703994751
+      },
+      {
+        "name": "model.layers.21.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.012068847194314003,
+        "damped_quadratic_loss": 1.9055752754211426
+      },
+      {
+        "name": "model.layers.21.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0015716772759333253,
+        "damped_quadratic_loss": 0.884311318397522
+      },
+      {
+        "name": "model.layers.21.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.005360335111618042,
+        "damped_quadratic_loss": 68.50560760498047
+      },
+      {
+        "name": "model.layers.21.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.005360335111618042,
+        "damped_quadratic_loss": 70.710693359375
+      },
+      {
+        "name": "model.layers.21.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0006449649226851761,
+        "damped_quadratic_loss": 11.619620323181152
+      },
+      {
+        "name": "model.layers.22.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.022407518699765205,
+        "damped_quadratic_loss": 14.508427619934082
+      },
+      {
+        "name": "model.layers.22.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.022407518699765205,
+        "damped_quadratic_loss": 3.138214111328125
+      },
+      {
+        "name": "model.layers.22.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.022407518699765205,
+        "damped_quadratic_loss": 3.849915027618408
+      },
+      {
+        "name": "model.layers.22.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0022375108674168587,
+        "damped_quadratic_loss": 1.3880850076675415
+      },
+      {
+        "name": "model.layers.22.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.006303912028670311,
+        "damped_quadratic_loss": 75.94740295410156
+      },
+      {
+        "name": "model.layers.22.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.006303912028670311,
+        "damped_quadratic_loss": 74.74523162841797
+      },
+      {
+        "name": "model.layers.22.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0010233584325760603,
+        "damped_quadratic_loss": 16.338714599609375
+      },
+      {
+        "name": "model.layers.23.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.019852567464113235,
+        "damped_quadratic_loss": 13.9866361618042
+      },
+      {
+        "name": "model.layers.23.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.019852567464113235,
+        "damped_quadratic_loss": 3.1546599864959717
+      },
+      {
+        "name": "model.layers.23.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.019852567464113235,
+        "damped_quadratic_loss": 3.7088823318481445
+      },
+      {
+        "name": "model.layers.23.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.002561885165050626,
+        "damped_quadratic_loss": 1.9917473793029785
+      },
+      {
+        "name": "model.layers.23.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.007739812135696411,
+        "damped_quadratic_loss": 93.89254760742188
+      },
+      {
+        "name": "model.layers.23.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.007739812135696411,
+        "damped_quadratic_loss": 87.7208023071289
+      },
+      {
+        "name": "model.layers.23.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0013793573016300797,
+        "damped_quadratic_loss": 23.307859420776367
+      },
+      {
+        "name": "model.layers.24.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03296118229627609,
+        "damped_quadratic_loss": 22.706377029418945
+      },
+      {
+        "name": "model.layers.24.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03296118229627609,
+        "damped_quadratic_loss": 5.214663982391357
+      },
+      {
+        "name": "model.layers.24.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03296118229627609,
+        "damped_quadratic_loss": 6.8558125495910645
+      },
+      {
+        "name": "model.layers.24.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.002493603155016899,
+        "damped_quadratic_loss": 2.1577870845794678
+      },
+      {
+        "name": "model.layers.24.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.008956934325397015,
+        "damped_quadratic_loss": 104.81309509277344
+      },
+      {
+        "name": "model.layers.24.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.008956934325397015,
+        "damped_quadratic_loss": 95.7680435180664
+      },
+      {
+        "name": "model.layers.24.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0017048772424459457,
+        "damped_quadratic_loss": 30.41067123413086
+      },
+      {
+        "name": "model.layers.25.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.02623223327100277,
+        "damped_quadratic_loss": 16.070920944213867
+      },
+      {
+        "name": "model.layers.25.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.02623223327100277,
+        "damped_quadratic_loss": 3.924906015396118
+      },
+      {
+        "name": "model.layers.25.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.02623223327100277,
+        "damped_quadratic_loss": 4.6098809242248535
+      },
+      {
+        "name": "model.layers.25.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0014026776188984513,
+        "damped_quadratic_loss": 1.1733481884002686
+      },
+      {
+        "name": "model.layers.25.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.010072072967886925,
+        "damped_quadratic_loss": 123.22445678710938
+      },
+      {
+        "name": "model.layers.25.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.010072072967886925,
+        "damped_quadratic_loss": 110.66360473632812
+      },
+      {
+        "name": "model.layers.25.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001968643395230174,
+        "damped_quadratic_loss": 37.835716247558594
+      },
+      {
+        "name": "model.layers.26.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03600430116057396,
+        "damped_quadratic_loss": 27.404491424560547
+      },
+      {
+        "name": "model.layers.26.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03600430116057396,
+        "damped_quadratic_loss": 6.343810558319092
+      },
+      {
+        "name": "model.layers.26.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.03600430116057396,
+        "damped_quadratic_loss": 7.677463531494141
+      },
+      {
+        "name": "model.layers.26.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.001231136848218739,
+        "damped_quadratic_loss": 1.391566276550293
+      },
+      {
+        "name": "model.layers.26.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01194288581609726,
+        "damped_quadratic_loss": 151.7830810546875
+      },
+      {
+        "name": "model.layers.26.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01194288581609726,
+        "damped_quadratic_loss": 140.03021240234375
+      },
+      {
+        "name": "model.layers.26.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.002297347644343972,
+        "damped_quadratic_loss": 44.63484191894531
+      },
+      {
+        "name": "model.layers.27.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.05018381401896477,
+        "damped_quadratic_loss": 32.876712799072266
+      },
+      {
+        "name": "model.layers.27.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.05018381401896477,
+        "damped_quadratic_loss": 7.29272985458374
+      },
+      {
+        "name": "model.layers.27.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.05018381401896477,
+        "damped_quadratic_loss": 9.810565948486328
+      },
+      {
+        "name": "model.layers.27.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0020108919125050306,
+        "damped_quadratic_loss": 1.5044324398040771
+      },
+      {
+        "name": "model.layers.27.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.013126283884048462,
+        "damped_quadratic_loss": 168.7223663330078
+      },
+      {
+        "name": "model.layers.27.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.013126283884048462,
+        "damped_quadratic_loss": 161.12841796875
+      },
+      {
+        "name": "model.layers.27.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.0030743281822651625,
+        "damped_quadratic_loss": 60.032257080078125
+      },
+      {
+        "name": "model.layers.28.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.05774620920419693,
+        "damped_quadratic_loss": 35.49775695800781
+      },
+      {
+        "name": "model.layers.28.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.05774620920419693,
+        "damped_quadratic_loss": 8.870467185974121
+      },
+      {
+        "name": "model.layers.28.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.05774620920419693,
+        "damped_quadratic_loss": 10.353941917419434
+      },
+      {
+        "name": "model.layers.28.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.003352540545165539,
+        "damped_quadratic_loss": 2.541311502456665
+      },
+      {
+        "name": "model.layers.28.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01449301652610302,
+        "damped_quadratic_loss": 190.94808959960938
+      },
+      {
+        "name": "model.layers.28.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01449301652610302,
+        "damped_quadratic_loss": 190.1064453125
+      },
+      {
+        "name": "model.layers.28.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004398187156766653,
+        "damped_quadratic_loss": 86.35033416748047
+      },
+      {
+        "name": "model.layers.29.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.09472216665744781,
+        "damped_quadratic_loss": 86.78641510009766
+      },
+      {
+        "name": "model.layers.29.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.09472216665744781,
+        "damped_quadratic_loss": 20.035537719726562
+      },
+      {
+        "name": "model.layers.29.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.09472216665744781,
+        "damped_quadratic_loss": 27.401649475097656
+      },
+      {
+        "name": "model.layers.29.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00238618953153491,
+        "damped_quadratic_loss": 2.5340640544891357
+      },
+      {
+        "name": "model.layers.29.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.016653893515467644,
+        "damped_quadratic_loss": 227.76513671875
+      },
+      {
+        "name": "model.layers.29.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.016653893515467644,
+        "damped_quadratic_loss": 236.87823486328125
+      },
+      {
+        "name": "model.layers.29.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.00541995232924819,
+        "damped_quadratic_loss": 110.37782287597656
+      },
+      {
+        "name": "model.layers.30.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.1291235387325287,
+        "damped_quadratic_loss": 101.75434112548828
+      },
+      {
+        "name": "model.layers.30.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.1291235387325287,
+        "damped_quadratic_loss": 25.740005493164062
+      },
+      {
+        "name": "model.layers.30.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.1291235387325287,
+        "damped_quadratic_loss": 32.75877380371094
+      },
+      {
+        "name": "model.layers.30.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004947119392454624,
+        "damped_quadratic_loss": 4.6969380378723145
+      },
+      {
+        "name": "model.layers.30.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01772652380168438,
+        "damped_quadratic_loss": 247.07896423339844
+      },
+      {
+        "name": "model.layers.30.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01772652380168438,
+        "damped_quadratic_loss": 266.16644287109375
+      },
+      {
+        "name": "model.layers.30.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.007521485444158316,
+        "damped_quadratic_loss": 160.4120330810547
+      },
+      {
+        "name": "model.layers.31.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.16033834218978882,
+        "damped_quadratic_loss": 132.44422912597656
+      },
+      {
+        "name": "model.layers.31.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.16033834218978882,
+        "damped_quadratic_loss": 35.681724548339844
+      },
+      {
+        "name": "model.layers.31.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.16033834218978882,
+        "damped_quadratic_loss": 49.22670364379883
+      },
+      {
+        "name": "model.layers.31.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.004592522978782654,
+        "damped_quadratic_loss": 5.210938930511475
+      },
+      {
+        "name": "model.layers.31.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01736372336745262,
+        "damped_quadratic_loss": 254.6283416748047
+      },
+      {
+        "name": "model.layers.31.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.01736372336745262,
+        "damped_quadratic_loss": 287.810546875
+      },
+      {
+        "name": "model.layers.31.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.010044459253549576,
+        "damped_quadratic_loss": 210.77178955078125
+      },
+      {
+        "name": "model.layers.32.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.22318997979164124,
+        "damped_quadratic_loss": 191.14328002929688
+      },
+      {
+        "name": "model.layers.32.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.22318997979164124,
+        "damped_quadratic_loss": 47.267250061035156
+      },
+      {
+        "name": "model.layers.32.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.22318997979164124,
+        "damped_quadratic_loss": 71.8481216430664
+      },
+      {
+        "name": "model.layers.32.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.006920031271874905,
+        "damped_quadratic_loss": 6.40385103225708
+      },
+      {
+        "name": "model.layers.32.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.018290894106030464,
+        "damped_quadratic_loss": 270.4446716308594
+      },
+      {
+        "name": "model.layers.32.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.018290894106030464,
+        "damped_quadratic_loss": 314.6412658691406
+      },
+      {
+        "name": "model.layers.32.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.012473409064114094,
+        "damped_quadratic_loss": 278.3531799316406
+      },
+      {
+        "name": "model.layers.33.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.37724316120147705,
+        "damped_quadratic_loss": 404.7313537597656
+      },
+      {
+        "name": "model.layers.33.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.37724316120147705,
+        "damped_quadratic_loss": 85.3211669921875
+      },
+      {
+        "name": "model.layers.33.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.37724316120147705,
+        "damped_quadratic_loss": 164.76060485839844
+      },
+      {
+        "name": "model.layers.33.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.012312392704188824,
+        "damped_quadratic_loss": 11.74132251739502
+      },
+      {
+        "name": "model.layers.33.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.020442258566617966,
+        "damped_quadratic_loss": 290.2151794433594
+      },
+      {
+        "name": "model.layers.33.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.020442258566617966,
+        "damped_quadratic_loss": 344.66912841796875
+      },
+      {
+        "name": "model.layers.33.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.018794093281030655,
+        "damped_quadratic_loss": 360.3600769042969
+      },
+      {
+        "name": "model.layers.34.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.4049327075481415,
+        "damped_quadratic_loss": 335.9622497558594
+      },
+      {
+        "name": "model.layers.34.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.4049327075481415,
+        "damped_quadratic_loss": 75.549560546875
+      },
+      {
+        "name": "model.layers.34.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.4049327075481415,
+        "damped_quadratic_loss": 130.36549377441406
+      },
+      {
+        "name": "model.layers.34.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.031032999977469444,
+        "damped_quadratic_loss": 22.80841064453125
+      },
+      {
+        "name": "model.layers.34.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.028006667271256447,
+        "damped_quadratic_loss": 338.889404296875
+      },
+      {
+        "name": "model.layers.34.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.028006667271256447,
+        "damped_quadratic_loss": 376.02020263671875
+      },
+      {
+        "name": "model.layers.34.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.034470632672309875,
+        "damped_quadratic_loss": 449.0909423828125
+      },
+      {
+        "name": "model.layers.35.self_attn.q_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.21790345013141632,
+        "damped_quadratic_loss": 177.63836669921875
+      },
+      {
+        "name": "model.layers.35.self_attn.k_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.21790345013141632,
+        "damped_quadratic_loss": 44.5324592590332
+      },
+      {
+        "name": "model.layers.35.self_attn.v_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.21790345013141632,
+        "damped_quadratic_loss": 61.770851135253906
+      },
+      {
+        "name": "model.layers.35.self_attn.o_proj",
+        "bits": 4,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.02821304462850094,
+        "damped_quadratic_loss": 27.618789672851562
+      },
+      {
+        "name": "model.layers.35.mlp.gate_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.050568707287311554,
+        "damped_quadratic_loss": 488.43695068359375
+      },
+      {
+        "name": "model.layers.35.mlp.up_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.050568707287311554,
+        "damped_quadratic_loss": 499.12957763671875
+      },
+      {
+        "name": "model.layers.35.mlp.down_proj",
+        "bits": 3,
+        "group_size": 128,
+        "qparam_method": "minmax",
+        "calibration_tokens": 262144,
+        "dead_columns": 0,
+        "damping": 0.113332599401474,
+        "damped_quadratic_loss": 508.04620361328125
+      }
+    ],
+    "seconds": 229.65211307164282
+  }
+}
